@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Andrea Mikhaiel — AI / ML Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-brand">
+      <span class="nav-brand-mark">[ x, y, z ]</span>
+      <span class="nav-brand-name">Andrea Mikhaiel</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#other-projects">Archive</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="nav-cta">Get in touch</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-grid-overlay" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <p class="hero-eyebrow">
+        <span class="bbox-tag">class: engineer</span>
+      </p>
+      <h1 class="hero-title">
+        Building systems that<br>
+        <span class="hero-title-accent">perceive</span> and
+        <span class="hero-title-accent">decide.</span>
+      </h1>
+      <p class="hero-subtitle">
+        Software & ML Engineer with a focus on computer vision. Politecnico di Milano — BSc Computer Engineering, MSc Artificial Intelligence.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View projects</a>
+        <a href="/assets/cv/cv-andrea-mikhaiel.pdf" class="btn btn-secondary">Download CV</a>
+      </div>
+    </div>
+    <div class="hero-coords" aria-hidden="true">
+      <img src="assets/images/hero/foto-portfolio.png" alt="Foto Portfolio" class="visual-img">
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about">
+    <div class="section-head">
+      <span class="bbox-tag">class: profile</span>
+      <h2>About</h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-text">
+        <p class="lead-text">
+          I've always had two parallel obsessions: technology and images (photography, graphic design, anything visual). Computer vision is where these finally converge, letting me work on machines that don't just process pixels but actually understand what they're looking at.
+        </p>
+        <p class="lead-text">
+          That same instinct for building things extends beyond research. Over the past few years I've worked as a freelance developer, shipping web apps and mobile products end-to-end, from architecture decisions to something real users interact with. I like moving between the two: the depth of ML research and the discipline of shipping software that works.
+        </p>
+      </div>
+
+      <div class="about-education">
+        <h3 class="about-subhead">Education</h3>
+        <ul class="edu-list">
+          <li class="edu-item">
+            <div class="edu-top">
+              <span class="edu-degree">MSc, Artificial Intelligence</span>
+              <span class="edu-date">2024 — 2026 (thesis in progress)</span>
+            </div>
+            <div class="edu-school">Politecnico di Milano</div>
+            <div class="edu-detail">Coursework average: 29.0 / 30 · Thesis: 3D Object Detection for Autonomous Driving</div>
+          </li>
+          <li class="edu-item">
+            <div class="edu-top">
+              <span class="edu-degree">BSc, Computer Engineering</span>
+              <span class="edu-date">2021 — 2024</span>
+            </div>
+            <div class="edu-school">Politecnico di Milano</div>
+            <div class="edu-detail">Graduated 110/110 cum laude</div>
+          </li>
+          <li class="edu-item">
+            <div class="edu-top">
+              <span class="edu-degree">Scientific High School Diploma</span>
+              <span class="edu-date">2016 — 2021</span>
+            </div>
+            <div class="edu-school">ITIS Ettore Molinari</div>
+            <div class="edu-detail">Graduated 100/100 cum laude</div>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="skills-block">
+      <h3 class="about-subhead">Skills</h3>
+      <div class="skills-grid">
+        <div class="skills-cat">
+          <span class="skills-cat-label">Languages</span>
+          <p class="skills-cat-items"><b>C</b>, <b>Java</b>, <b>Python</b>, <b>C++</b>, C#, HTML, MATLAB, Kotlin, Flutter</p>
+        </div>
+        <div class="skills-cat">
+          <span class="skills-cat-label">ML &amp; Computer Vision</span>
+          <p class="skills-cat-items">OpenCV, PIL, PyTorch, Scikit-learn, numpy, pandas</p>
+        </div>
+        <div class="skills-cat">
+          <span class="skills-cat-label">Backend &amp; Systems</span>
+          <p class="skills-cat-items">SQL, MongoDB, ElasticSearch, Firebase</p>
+        </div>
+        <div class="skills-cat">
+          <span class="skills-cat-label">Tools</span>
+          <p class="skills-cat-items">Git, Intellij, Android Studio, VS code, Unity, Unreal Engine, Google Colab, Adobe suite</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURED PROJECTS ============ -->
+  <section class="projects" id="projects">
+    <div class="section-head">
+      <span class="bbox-tag">class: featured_project · count: 5</span>
+      <h2>Projects</h2>
+      <p class="section-intro">
+        Selected work spanning DL projects, personal and shipped products.
+      </p>
+    </div>
+
+    <div class="project-list">
+
+      <!-- PROJECT 1 -->
+      <article class="project-case" id="project-thesis">
+        <div class="project-visual">
+          <div class="visual-placeholder">
+            <img src="assets/images/projects/object-detection.png" alt="3D object detection on point-cloud" class="visual-img">
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-meta">
+            <span class="bbox-tag">01 / thesis</span>
+            <span class="project-status">In progress</span>
+          </div>
+          <h3 class="project-title">Deep Learning for 3D Object Detection in Autonomous Driving</h3>
+          <p class="project-summary">This thesis explores novel strategies for improving 3D perception in the context of autonomous driving, with a strong focus on generalization and multi-task integration.</p>
+
+          <dl class="case-study">
+            <div class="case-row">
+              <dt>Problem</dt>
+              <dd>Standard 3D detection relies on supervised learning and fixed classes, struggling with novel real-world obstacles and dynamic environments.</dd>
+            </div>
+            <div class="case-row">
+              <dt>My role &amp; scope</dt>
+              <dd>Developing novel strategies to enhance 3D perception through multi-modal fusion, open-world recognition, and multi-task learning.</dd>
+            </div>
+            <div class="case-row">
+              <dt>Tech stack</dt>
+              <dd>Python, PyTorch (deep learning & computer vision)</dd>
+            </div>
+            <div class="case-row">
+              <dt>Key decisions &amp; challenges</dt>
+              <dd>Integrating LiDAR and camera data to balance feature fusion with computational efficiency, enabling detection of unlabelled objects and multi-task learning (3D detection + segmentation).</dd>
+            </div>
+            <div class="case-row">
+              <dt>Results</dt>
+              <dd>Work in progress.</dd>
+            </div>
+          </dl>
+
+          <div class="project-links">
+            <span class="project-link project-link-disabled">Thesis still work in progress. Code will be available on completion.</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJECT 2 -->
+      <article class="project-case" id="project-nlp">
+        <div class="project-visual">
+          <div class="visual-placeholder">
+            <img src="assets/images/projects/polimillionaire.png" alt="PoliMillionaire interface" class="visual-img">
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-meta">
+            <span class="bbox-tag">02 / university · NLP</span>
+            <span class="project-status">Complete</span>
+          </div>
+          <h3 class="project-title">Who Wants to Be a PoliMillionaire</h3>
+          <p class="project-summary">Development of an autonomous agent designed to compete in the "Who Wants to be a PoliMillionaire?" online quiz using exclusively locally-hosted NLP models.</p>
+
+          <dl class="case-study">
+            <div class="case-row">
+              <dt>Problem</dt>
+              <dd>The system must autonomously answer multiple-choice questions across five different categories. The critical constraint is a strict 30-second timeout per question, coupled with a complete restriction on using any external APIs.</dd>
+            </div>
+            <div class="case-row">
+              <dt>My role &amp; scope</dt>
+              <dd>Collaborated within a 5-member team to design, implement, and test the autonomous answering agent.</dd>
+            </div>
+            <div class="case-row">
+              <dt>Tech stack</dt>
+              <dd>Python, PyTorch, huggingface</dd>
+            </div>
+            <div class="case-row">
+              <dt>Key decisions &amp; challenges</dt>
+              <dd>We optimized the NLP pipeline to balance accuracy with the strict 30-second local inference limit, while specifically addressing the complex reasoning required for the mathematics category. Additionally, we expanded the agent by integrating a local Speech-to-Text (STT) module to process real-time audio inputs in "speech mode".</dd>
+            </div>
+            <div class="case-row">
+              <dt>Results</dt>
+              <dd>Successfully implemented the autonomous agent for the competition. A full video presentation demonstrating the system's performance was produced for the course evaluation.</dd>
+            </div>
+          </dl>
+
+          <div class="project-links">
+            <a href="https://github.com/JasminSpinetto/Trivia_chatbot" target="_blank" class="project-link">View on GitHub →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJECT 3 -->
+      <article class="project-case" id="project-anomaly">
+        <div class="project-visual">
+          <div class="visual-placeholder">
+            <img src="assets/images/projects/anomaly-detection.png" alt="Dinomaly pipeline" class="visual-img">
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-meta">
+            <span class="bbox-tag">03 / university · CV</span>
+            <span class="project-status">Complete</span>
+          </div>
+          <h3 class="project-title">Anomaly Detection in Images</h3>
+          <p class="project-summary">Development of an advanced deep learning pipeline for pixel-level anomaly detection on a multi-class, multi-view dataset, utilizing an ensemble of memory-based and reconstruction-based methods.</p>
+
+          <dl class="case-study">
+            <div class="case-row">
+              <dt>Problem</dt>
+              <dd>The system had to perform unsupervised anomaly detection across 8 highly heterogeneous classes (industrial parts and natural products) using a limited set of labeled anomalies. Because defects ranged from fine textures to semantic errors, no single global configuration could fit all objects.</dd>
+            </div>
+            <div class="case-row">
+              <dt>My role &amp; scope</dt>
+              <dd>Collaborated within a 4-member team to design, train, and post-process the anomaly detection models.</dd>
+            </div>
+            <div class="case-row">
+              <dt>Tech stack</dt>
+              <dd>Python, PyTorch</dd>
+            </div>
+            <div class="case-row">
+              <dt>Key decisions &amp; challenges</dt>
+              <dd>The primary challenge was managing the dataset's high heterogeneity, which we tackled by designing a per-class late ensemble fusing PatchCore and Dinomaly over a shared frozen DINOv2 backbone. To respect computational budgets while improving small anomaly detection, we strategically traded model size for higher input resolutions (448x448) on specific high-detail classes. Additionally, we refined the raw predictions through a custom post-processing pipeline.</dd>
+            </div>
+            <div class="case-row">
+              <dt>Results</dt>
+              <dd>The specialized ensemble successfully adapted to the unique defect characteristics of each object, achieving a final private evaluation score of 0.8661.</dd>
+            </div>
+          </dl>
+
+          <div class="project-links">
+            <a href="viewer.html?file=assets/notebooks/adl-code-challenge.ipynb" target="_blank" class="project-link">Notebook →</a>
+            <a href="assets/docs/adl-report-challenge.pdf" target="_blank" class="project-link">Report →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJECT 4 -->
+      <article class="project-case" id="project-codex">
+        <div class="project-visual">
+          <div class="visual-placeholder">
+            <img src="assets/images/projects/codex-naturalis.png" alt="Codex Naturalis" class="visual-img">
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-meta">
+            <span class="bbox-tag">04 / university · software eng.</span>
+            <span class="project-status">Complete</span>
+          </div>
+          <h3 class="project-title">Codex Naturalis</h3>
+          <p class="project-summary">Full-stack development of a digital multiplayer adaptation of the card game "Codex Naturalis", featuring both a Command Line Interface (CLI) and a Graphical User Interface (GUI).</p>
+
+          <dl class="case-study">
+            <div class="case-row">
+              <dt>Problem</dt>
+              <dd>The objective was to transition a physical card game into a fully functional, distributed online multiplayer application. This required designing a robust system capable of handling reliable client-server communication and maintaining a scalable codebase.</dd>
+            </div>
+            <div class="case-row">
+              <dt>My role &amp; scope</dt>
+              <dd>Software Engineering Capstone project for my Bachelor's degree. Collaborated within a 4-member team to manage the entire software development lifecycle, from system architecture to testing and deployment.</dd>
+            </div>
+            <div class="case-row">
+              <dt>Tech stack</dt>
+              <dd>Java, JavaFX, Model-View-Controller (MVC), Object-Oriented Programming (OOP), JUnit</dd>
+            </div>
+            <div class="case-row">
+              <dt>Key decisions &amp; challenges</dt>
+              <dd>A core architectural decision was implementing the MVC pattern to seamlessly decouple the underlying game logic from the dual user interfaces (CLI and GUI). The primary challenges included managing real-time client-server synchronization for multiplayer matches and ensuring software reliability through the strict application of design patterns, automated JUnit testing, and collaborative Git workflows.</dd>
+            </div>
+            <div class="case-row">
+              <dt>Results</dt>
+              <dd>Successfully delivered a robust and fully playable online multiplayer card game. The project demonstrated a strong adherence to modern software engineering principles, effective version control management, and agile team collaboration.</dd>
+            </div>
+          </dl>
+
+          <div class="project-links">
+            <a href="https://github.com/AndreaMikhaiel/ing-sw-2024-Mikhaiel-Eskarous-Ghattas-Fontana" target="_blank" class="project-link">View on GitHub →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJECT 5 -->
+      <article class="project-case" id="project-smartstays">
+        <div class="project-visual">
+          <div class="visual-placeholder">
+            <img src="assets/images/projects/smart-stays.png" alt="SmartStays app" class="visual-img">
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-meta">
+            <span class="bbox-tag">05 / personal · product</span>
+            <span class="project-status">Shipped</span>
+          </div>
+          <h3 class="project-title">SmartStays</h3>
+          <p class="project-summary">A native Android app that replaced spreadsheets and manual coordination with a shared system for booking management, occupancy stats, and role-based access across a small property management team.</p>
+
+          <dl class="case-study">
+            <div class="case-row">
+              <dt>Problem</dt>
+              <dd>The client managed multiple booking apartments manually: spreadsheets, no shared visibility into occupancy or performance, and no easy way to keep staff aligned. </dd>
+            </div>
+            <div class="case-row">
+              <dt>My role &amp; scope</dt>
+              <dd>Solo developer, end-to-end: requirements gathering with the client, architecture, UI/UX, and implementation. Built for a single admin (property manager) overseeing a small team of employees (2–10 users).</dd>
+            </div>
+            <div class="case-row">
+              <dt>Tech stack</dt>
+              <dd>Kotlin, Android Studio,Google Drive API</dd>
+            </div>
+            <div class="case-row">
+              <dt>Key decisions &amp; challenges</dt>
+              <dd>Chose Drive-hosted spreadsheets over a traditional backend to keep infrastructure minimal for a small-scale client project. Since only the admin has write access, this sidestepped concurrent-write conflicts by design, without added locking logic. Access control uses fixed roles: full visibility for the admin, scoped read access for employees.</dd>
+            </div>
+            <div class="case-row">
+              <dt>Results</dt>
+              <dd>The app is in active daily use by the client, supporting booking management, monthly/annual statistics, and information sharing across the team.</dd>
+            </div>
+          </dl>
+
+          <div class="project-links">
+            <span class="project-link project-link-disabled">Source under client NDA</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ OTHER PROJECTS / ARCHIVE ============ -->
+  <section class="archive" id="other-projects">
+    <div class="section-head">
+      <span class="bbox-tag">class: archive</span>
+      <h2>Other work</h2>
+      <p class="section-intro">
+        Smaller university projects and other personal experiments.
+      </p>
+    </div>
+
+    <div class="archive-grid">
+
+      <article class="archive-card">
+        <div class="archive-thumb">
+          <img src="assets/images/archive/time-series.png" alt="Time Series" class="visual-img-archive">
+        </div>
+        <div class="archive-card-body">
+          <span class="bbox-tag archive-tag">university · DL</span>
+          <h4 class="archive-title">Time Series Classification</h4>
+          <p class="archive-desc">Multivariate time series classifier assigning 180-step sequences to one of three classes based on multi-channel sensor measurements.</p>
+          <a href="viewer.html?file=assets/notebooks/an2dl-code-challenge1.ipynb" class="archive-link">Notebook →</a>
+          <a href="assets/docs/an2dl-report-challenge1.pdf" target="_blank" class="archive-link">Report →</a>
+        </div>
+      </article>
+
+      <article class="archive-card">
+        <div class="archive-thumb">
+          <img src="assets/images/archive/image-classification.png" alt="Image Classification" class="visual-img-archive">
+        </div>
+        <div class="archive-card-body">
+          <span class="bbox-tag archive-tag">university · DL</span>
+          <h4 class="archive-title">Image Classification</h4>
+          <p class="archive-desc">Deep learning classifier assigning low-magnification histology images to one of four molecular subtypes for disease identification.</p>
+          <a href="viewer.html?file=assets/notebooks/an2dl-code-challenge2.ipynb" class="archive-link">Notebook →</a>
+          <a href="assets/docs/an2dl-report-challenge2.pdf" target="_blank" class="archive-link">Report →</a>
+        </div>
+      </article>
+
+      <article class="archive-card">
+        <div class="archive-thumb">
+          <img src="assets/images/archive/uml.png" alt="Student & Companies" class="visual-img-archive">
+        </div>
+        <div class="archive-card-body">
+          <span class="bbox-tag archive-tag">university · systems</span>
+          <h4 class="archive-title">Students &amp; Companies</h4>
+          <p class="archive-desc">Requirements and design specification for a platform matching students with companies for internship placements.</p>
+          <a href="https://github.com/AndreaMikhaiel/MikhaielEskarous" target="_blank" class="archive-link">GitHub →</a>
+        </div>
+      </article>
+
+      <article class="archive-card">
+        <div class="archive-thumb">
+          <img src="assets/images/archive/smud.png" alt="ElasticSearch" class="visual-img-archive">
+        </div>
+        <div class="archive-card-body">
+          <span class="bbox-tag archive-tag">university · data</span>
+          <h4 class="archive-title">SMUD — Big &amp; Unstructured Data</h4>
+          <p class="archive-desc">Search and analytics system built on a public Kaggle dataset using ElasticSearch for indexing and querying.</p>
+          <a href="assets/docs/smud-project.pdf" target="_blank" class="archive-link">Report →</a>
+        </div>
+      </article>
+
+      <article class="archive-card">
+        <div class="archive-thumb">
+          <img src="assets/images/archive/aapp.png" alt="AAPP - Parallel Programming" class="visual-img-archive">
+        </div>
+        <div class="archive-card-body">
+          <span class="bbox-tag archive-tag">university · systems</span>
+          <h4 class="archive-title">AAPP — Parallel Programming</h4>
+          <p class="archive-desc">Primality testing algorithm in C++, exploring asymptotic time complexity and performance profiling.</p>
+          <a href="viewer.html?file=assets/notebooks/aapp-project.ipynb" class="archive-link">Notebook →</a>
+          <a href="assets/docs/aapp-report.pdf" target="_blank" class="archive-link">Report →</a>
+        </div>
+      </article>
+
+      <article class="archive-card">
+        <div class="archive-thumb">
+          <img src="assets/images/archive/athen-go.png" alt="AthenGo" class="visual-img-archive">
+        </div>
+        <div class="archive-card-body">
+          <span class="bbox-tag archive-tag">personal · app</span>
+          <h4 class="archive-title">AthenGo</h4>
+          <p class="archive-desc">Cross-platform app for a church pilgrimage: itinerary with stage descriptions, participant list, and review submission.</p>
+          <span class="project-link project-link-disabled">Source under client NDA</span>
+        </div>
+      </article>
+
+      <article class="archive-card">
+        <div class="archive-thumb">
+          <img src="assets/images/archive/move-in-comfort.png" alt="Move in Comfort" class="visual-img-archive">
+        </div>
+        <div class="archive-card-body">
+          <span class="bbox-tag archive-tag">personal · web</span>
+          <h4 class="archive-title">moveinconfort.it</h4>
+          <p class="archive-desc">Website for a Milan-based NCC (chauffeur service) transport company.</p>
+          <a href="https://moveincomfort.it/" target="_blank" class="archive-link">Visit site →</a>
+        </div>
+      </article>
+
+      <!-- Optional — game dev, outside core ML/SWE focus. Keep only if you want to show range. -->
+      <article class="archive-card">
+        <div class="archive-thumb">
+          <img src="assets/images/archive/light-jump.png" alt="Light Jump" class="visual-img-archive">
+        </div>
+        <div class="archive-card-body">
+          <span class="bbox-tag archive-tag">personal · game</span>
+          <h4 class="archive-title">Light Jump - Play Store</h4>
+          <p class="archive-desc">Platform mobile game with jump-based mechanics across obstacles, built in Unity.</p>
+          <span class="project-link project-link-disabled">Currently not public on the store.</span>
+          <a href="https://youtu.be/BaYygTo09iw" target="_blank" class="archive-link">Video →</a>
+        </div>
+      </article>
+
+      <article class="archive-card">
+        <div class="archive-thumb">
+          <img src="assets/images/archive/space-holiday.png" alt="Space Holiday" class="visual-img-archive">
+        </div>
+        <div class="archive-card-body">
+          <span class="bbox-tag archive-tag">personal · game</span>
+          <h4 class="archive-title">Space Holiday - Play Store</h4>
+          <p class="archive-desc">Space exploration/adventure game built with Unreal Engine 4 Blueprints.</p>
+          <span class="project-link project-link-disabled">Currently not public on the store.</span>
+          <a href="https://youtu.be/knsEb0LhA2g" target="_blank" class="archive-link">Video →</a>
+        </div>
+      </article>
+
+      <!-- duplicate .archive-card blocks as needed for more entries -->
+
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <span class="bbox-tag">class: contact</span>
+      <h2 class="contact-title">Let's talk.</h2>
+      <p class="contact-text">
+        Looking for my next challenge, with a strong focus on AI/ML and a broad interest in software development. Let's connect!
+      </p>
+      <div class="contact-links">
+        <a href="mailto:mikhaiel.andrea03@gmail.com" class="contact-link">
+          <span class="contact-link-label">Email</span>
+          <span class="contact-link-value">mikhaiel.andrea03@gmail.com</span>
+        </a>
+        <a href="https://www.linkedin.com/in/andrea-mikhaiel/" target="_blank" class="contact-link">
+          <span class="contact-link-label">LinkedIn</span>
+          <span class="contact-link-value">https://www.linkedin.com/in/andrea-mikhaiel/</span>
+        </a>
+        <a href="https://github.com/AndreaMikhaiel" target="_blank" class="contact-link">
+          <span class="contact-link-label">GitHub</span>
+          <span class="contact-link-value">github.com/AndreaMikhaiel</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <span>© 2026 Andrea Mikhaiel</span>
+    <span class="footer-coords">Milan, Italy</span>
+  </div>
+</footer>
+
+</body>
+</html>
