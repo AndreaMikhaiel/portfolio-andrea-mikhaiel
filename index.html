@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Andrea Mikhaiel — AI / ML Engineer</title>
+<title>Andrea Mikhaiel - AI / ML Engineer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
@@ -43,7 +43,7 @@
         <span class="hero-title-accent">decide.</span>
       </h1>
       <p class="hero-subtitle">
-        Software & ML Engineer with a focus on computer vision. Politecnico di Milano — BSc Computer Engineering, MSc Artificial Intelligence.
+        Software & ML Engineer with a focus on computer vision. Politecnico di Milano - BSc Computer Science & Engineering, MSc Artificial Intelligence.
       </p>
       <div class="hero-actions">
         <a href="#projects" class="btn btn-primary">View projects</a>
@@ -78,18 +78,18 @@
           <li class="edu-item">
             <div class="edu-top">
               <span class="edu-degree">MSc, Artificial Intelligence</span>
-              <span class="edu-date">2024 — 2026 (thesis in progress)</span>
+              <span class="edu-date">2024 — 2026</span>
             </div>
             <div class="edu-school">Politecnico di Milano</div>
-            <div class="edu-detail">Coursework average: 28.95 / 30 · Thesis: 3D Object Detection for Autonomous Driving</div>
+            <div class="edu-detail">Graduated <b>TBD</b></div>
           </li>
           <li class="edu-item">
             <div class="edu-top">
-              <span class="edu-degree">BSc, Computer Engineering</span>
+              <span class="edu-degree">BSc, Computer Science & Engineering</span>
               <span class="edu-date">2021 — 2024</span>
             </div>
             <div class="edu-school">Politecnico di Milano</div>
-            <div class="edu-detail">Graduated 110/110 cum laude</div>
+            <div class="edu-detail">Graduated <b>110/110 cum laude</b></div>
           </li>
           <li class="edu-item">
             <div class="edu-top">
@@ -97,7 +97,7 @@
               <span class="edu-date">2016 — 2021</span>
             </div>
             <div class="edu-school">ITIS Ettore Molinari</div>
-            <div class="edu-detail">Graduated 100/100 cum laude</div>
+            <div class="edu-detail">Graduated <b>100/100 cum laude</b></div>
           </li>
         </ul>
       </div>
@@ -148,36 +148,38 @@
         <div class="project-body">
           <div class="project-meta">
             <span class="bbox-tag">01 / thesis</span>
-            <span class="project-status">In progress</span>
+            <span class="project-status">Complete</span>
           </div>
-          <h3 class="project-title">3D Object Detection for Autonomous Driving</h3>
-          <p class="project-summary">This thesis explores novel strategies for improving 3D perception in the context of autonomous driving.</p>
+          <h3 class="project-title">Efficient LiDAR 3D Object Detection via Dense-to-Sparse Knowledge Distillation</h3>
+          <p class="project-summary">Master's thesis at Politecnico di Milano on reducing the inference cost of LiDAR-based 3D object detectors for autonomous driving, while preserving as much accuracy as possible.</p>
 
           <dl class="case-study">
             <div class="case-row">
               <dt>Problem</dt>
-              <dd>Standard 3D detection relies on supervised learning and fixed classes, struggling with point cloud sparsity and object occlusion.</dd>
+              <dd>LiDAR sensors with more beams produce denser scans, which describe distant objects better but are more expensive to process. On board a vehicle, compute and latency are limited. Reducing the input density lowers the cost but loses information: on KITTI, going from 64 to 16 beams drops Car AP by about 20%.</dd>
             </div>
             <div class="case-row">
               <dt>My role &amp; scope</dt>
-              <dd>Proposing a novel training pipeline, enabling existing architectures to learn far beyond their current capabilities.</dd>
+              <dd>Designed and implemented a dense-to-sparse knowledge distillation pipeline: a teacher trained on full 64-beam scans guides a student with the same architecture that only sees subsampled 32- or 16-beam scans. The dense scans are used only during training, so the student keeps the lower inference cost.</dd>
             </div>
             <div class="case-row">
               <dt>Tech stack</dt>
-              <dd>Python, PyTorch (deep learning & computer vision)</dd>
+              <dd>Python, PyTorch, OpenPCDet (PointPillars, PointRCNN), KITTI, KITTI-360, Waymo Dataset</dd>
             </div>
             <div class="case-row">
               <dt>Key decisions &amp; challenges</dt>
-              <dd>Work in progress.</dd>
+              <dd>Instead of making the model lighter, I reduced its input by subsampling scans per LiDAR beam. KITTI does not store laser indices, so I reconstructed them from the acquisition order. I designed distillation strategies for two opposite detector families: BEV feature distillation for PointPillars, and point- and RoI-level distillation for PointRCNN, where the correspondence between teacher and student must be built explicitly. I dropped an earlier object-level densification approach after finding that its teacher learned a density shortcut. I then extended the study to sparse sensors, using LiDAR super-resolution models (R2DM, FLASH) to generate the dense scans..</dd>
             </div>
             <div class="case-row">
               <dt>Results</dt>
-              <dd>Work in progress.</dd>
+              <dd>The distilled student beats the sparse-input baseline in 10 of 12 configurations, gaining up to +2.2 AP on Car at no extra inference cost. Going from 64 to 32 beams cuts PointRCNN inference time by about 31%. On Waymo, distilling from a single dense scan performs on par with multi-frame aggregation methods (+4.4 vs +4.7 L2 APH). With an ideal densifier the approach also works for sparse sensors, but current super-resolution models do not yet help detection.</dd>
             </div>
           </dl>
 
           <div class="project-links">
-            <span class="project-link project-link-disabled">Thesis still work in progress. Code will be available on completion.</span>
+            <a href="assets/docs/2026_12_Mikhaiel_Thesis.pdf" target="_blank" class="project-link">Thesis →</a>
+            <a href="assets/docs/2026_12_Mikhaiel_Executive Summary.pdf" target="_blank" class="project-link">Executive Summary →</a>
+            <a href="https://github.com/AndreaMikhaiel/MIRAGE" target="_blank" class="project-link">View on GitHub →</a>
           </div>
         </div>
       </article>
